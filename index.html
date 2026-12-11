@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chester, software projects</title>
+<meta name="description" content="Web, Android and data projects by Chester, a Monash IT student: CloudKitchen Pro, NutriTrack, the DURANT fantasy ranker and Oracle database work.">
+<meta property="og:title" content="Chester, software projects">
+<meta property="og:description" content="CloudKitchen Pro, NutriTrack, DURANT and database work, with live demos and source.">
+<meta property="og:image" content="https://mch050916.github.io/img/pass.png">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="wordmark" href="#top" aria-label="Chester, home">Chester</a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="#cloudkitchen">Work</a></li>
+        <li><a href="https://github.com/mch050916">GitHub</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container">
+      <div class="hero__head">
+        <h1>Software you can open and run.</h1>
+        <div class="hero__side">
+          <p class="lead">Chester, a Monash IT student building web, Android and data tools.</p>
+          <div class="actions">
+            <a class="btn" href="#contact">Get in touch</a>
+            <a class="btn btn--quiet" href="https://github.com/mch050916">GitHub profile</a>
+          </div>
+        </div>
+      </div>
+
+      <ol class="index" aria-label="Projects">
+        <li><a href="#cloudkitchen"><span class="index__name">CloudKitchen Pro</span><span class="index__what">Recipes ranked by what is in your pantry</span><span class="index__stack">Angular, Express, MongoDB</span></a></li>
+        <li><a href="#nutritrack"><span class="index__name">NutriTrack</span><span class="index__what">Diet scoring and coaching on Android</span><span class="index__stack">Kotlin, Compose, Room</span></a></li>
+        <li><a href="#durant"><span class="index__name">DURANT</span><span class="index__what">Fantasy rankings that punish streaky players</span><span class="index__stack">Python, pandas</span></a></li>
+        <li><a href="#toolkit"><span class="index__name">Oracle databases</span><span class="index__what">Schemas from ER models, SQL beside MongoDB</span><span class="index__stack">Oracle, PL/SQL</span></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="case" id="cloudkitchen">
+    <div class="container">
+      <div class="head-split">
+        <h2>CloudKitchen Pro</h2>
+        <p class="lead">Recipes hang on a rail as dockets, ranked by how much of each you already have.</p>
+      </div>
+      <figure class="shot shot--wide">
+        <img src="img/pass.png" width="1440" height="985" loading="lazy" alt="The pass dashboard: four recipe dockets on a rail, each marked with how stocked it is, above a use-first list and stock by location">
+        <figcaption>The pass: Avocado Toast Supreme is 83% stocked and still needs lemon juice.</figcaption>
+      </figure>
+      <div class="case__under">
+        <figure class="shot">
+          <img src="img/recipes.png" width="1440" height="900" loading="lazy" alt="Recipe list with search, meal filter and an in-stock tick beside each ingredient">
+          <figcaption>Recipes ticks each ingredient that is in stock.</figcaption>
+        </figure>
+        <div class="facts">
+          <dl>
+            <div><dt>Built with</dt><dd>Angular 20 with signals, Express 5, MongoDB, installable PWA</dd></div>
+            <div><dt>Tested</dt><dd>API tests and a frontend build on every push</dd></div>
+          </dl>
+          <p class="links"><a href="https://cloudkitchen-pro.onrender.com">Open the live demo</a><a href="https://github.com/mch050916/cloudkitchen-pro">Read the source</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="split" id="nutritrack">
+    <div class="container split__grid">
+      <div class="split__text">
+        <h2>NutriTrack</h2>
+        <p class="lead">An Android app that scores a diet out of 100 and coaches it upward.</p>
+        <dl>
+          <div><dt>Built with</dt><dd>Kotlin, Jetpack Compose, Room, Retrofit, MVVM</dd></div>
+          <div><dt>Coaching</dt><dd>Fruit lookups and Gemini tips, plus a clinician dashboard</dd></div>
+        </dl>
+        <p class="links"><a href="https://github.com/mch050916/NutriTrack/releases/latest">Download the APK</a><a href="https://github.com/mch050916/NutriTrack">Read the source</a></p>
+      </div>
+      <div class="phones">
+        <figure class="shot shot--phone">
+          <img src="img/home.png" width="405" height="900" loading="lazy" alt="Home screen with the food quality score ring at 43.8 out of 100">
+          <figcaption>Home, with the HEIFA score.</figcaption>
+        </figure>
+        <figure class="shot shot--phone">
+          <img src="img/insights.png" width="405" height="900" loading="lazy" alt="Insights screen with a score bar for each food group">
+          <figcaption>Insights, by food group.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="durant" id="durant">
+    <div class="container">
+      <div class="head-split">
+        <h2>DURANT</h2>
+        <p class="lead">Yahoo ranks players by average output. DURANT also penalises week-to-week swings, which lose head-to-head categories.</p>
+      </div>
+      <p class="formula" role="img" aria-label="G equals player stat minus league mean, over the square root of sigma squared plus kappa tau squared">
+        <span class="guide" aria-hidden="true"></span>
+        <span class="nb">G = (x − μ) /</span> <span class="nb">√(σ² + κτ²)</span>
+      </p>
+      <hr class="rule--double">
+      <table>
+        <caption>Top five for the 2026 to 27 season, from the model’s own output</caption>
+        <thead><tr><th scope="col">Rank</th><th scope="col">Player</th><th scope="col" class="num">DURANT value</th><th scope="col" class="num">Yahoo rank</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><th scope="row">Nikola Jokić</th><td class="num">7.30</td><td class="num">1</td></tr>
+          <tr><td class="num">2</td><th scope="row">Luka Dončić</th><td class="num">6.03</td><td class="num">3</td></tr>
+          <tr><td class="num">3</td><th scope="row">Shai Gilgeous-Alexander</th><td class="num">5.35</td><td class="num">4</td></tr>
+          <tr><td class="num">4</td><th scope="row">Victor Wembanyama</th><td class="num">4.95</td><td class="num">2</td></tr>
+          <tr><td class="num">5</td><th scope="row">Jalen Johnson</th><td class="num">3.68</td><td class="num">11</td></tr>
+        </tbody>
+      </table>
+      <p class="links"><a href="https://github.com/mch050916/FantasyBasketballRanking">Read the source</a></p>
+    </div>
+  </section>
+
+  <section class="toolkit" id="toolkit">
+    <div class="container toolkit__grid">
+      <h2>What I work in</h2>
+      <ul class="rows">
+        <li><h3>Web</h3><p>Angular, Node and Express, MongoDB, token auth, CI on GitHub Actions.</p></li>
+        <li><h3>Android</h3><p>Kotlin, Jetpack Compose, Room and Retrofit, with Robolectric tests.</p></li>
+        <li><h3>Data</h3><p>Python and pandas for models, backtests and a trade analyser.</p></li>
+        <li><h3>Databases</h3><p>Oracle <a href="https://github.com/mch050916/OracleDatabaseDesign">schema design</a> from an ER model; <a href="https://github.com/mch050916/DataWrangling_SQLNoSQL">SQL beside MongoDB</a>.</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="container">
+    <p class="footer__statement">Looking for a graduate or internship role in software.</p>
+    <ul class="footer__links">
+      <li><a href="#contact"><span class="fill" data-fill="email">your email address</span></a></li>
+      <li><a href="#contact"><span class="fill" data-fill="linkedin">your LinkedIn URL</span></a></li>
+      <li><a href="https://github.com/mch050916">github.com/mch050916</a></li>
+    </ul>
+    <p class="footer__legal">© 2026 Chester</p>
+  </div>
+</footer>
+
+</body>
+</html>
