@@ -10,10 +10,32 @@
       "synthetic": true,
       "telemetry_status": "unmatched_stop",
       "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "a1053fce837f654e2",
+      "agent_type": "untracked-native-fork",
+      "started_at": "2026-12-11T21:10:05.162Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-11T21:10:05.162Z",
+      "synthetic": true,
+      "telemetry_status": "unmatched_stop",
+      "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
+    },
+    {
+      "agent_id": "a5991ee35e0e65b76",
+      "agent_type": "untracked-native-fork",
+      "started_at": "2026-12-11T21:16:34.255Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-12-11T21:16:34.255Z",
+      "synthetic": true,
+      "telemetry_status": "unmatched_stop",
+      "telemetry_note": "SubagentStop arrived without a matching SubagentStart; native Agent/Task start telemetry was not observed."
     }
   ],
   "total_spawned": 0,
-  "total_completed": 1,
+  "total_completed": 3,
   "total_failed": 0,
-  "last_updated": "2026-12-11T21:04:23.834Z"
+  "last_updated": "2026-12-11T21:16:34.267Z"
 }
