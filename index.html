@@ -3,27 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chester, software projects</title>
-<meta name="description" content="Web, Android and data projects by Chester, a Monash IT student: CloudKitchen Pro, NutriTrack, the DURANT fantasy ranker and Oracle database work.">
-<meta property="og:title" content="Chester, software projects">
+<title>Chester Man, software projects</title>
+<meta name="description" content="Web, Android and data projects by Chester Man, a Monash IT student in Melbourne: CloudKitchen Pro, NutriTrack, the DURANT fantasy ranker and Oracle database work.">
+<meta property="og:title" content="Chester Man, software projects">
 <meta property="og:description" content="CloudKitchen Pro, NutriTrack, DURANT and database work, with live demos and source.">
 <meta property="og:image" content="https://mch050916.github.io/img/pass.png">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="nav">
   <div class="container nav__inner">
-    <a class="wordmark" href="#top" aria-label="Chester, home">Chester</a>
+    <a class="wordmark" href="#top" aria-label="Chester Man, home">Chester Man</a>
     <nav aria-label="Main">
       <ul class="nav__links">
-        <li><a href="#cloudkitchen">Work</a></li>
-        <li><a href="https://github.com/mch050916">GitHub</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a class="btn btn--quiet btn--small" href="cv/chester-man-cv.pdf" download>Download CV</a></li>
       </ul>
     </nav>
   </div>
@@ -32,101 +33,94 @@
 <main id="top">
   <section class="hero">
     <div class="container">
-      <div class="hero__head">
-        <h1>Hi, I’m Chester.</h1>
-        <div class="hero__side">
-          <p class="lead">I study IT at Monash. Here are four things I’ve built, from a recipe app to a fantasy basketball model.</p>
-          <div class="actions">
-            <a class="btn" href="#contact">Get in touch</a>
-            <a class="btn btn--quiet" href="https://github.com/mch050916">GitHub profile</a>
-          </div>
+      <h1>Hi, I’m Chester.</h1>
+      <div class="hero__row">
+        <p class="lead">I study IT at Monash. Here are four things I’ve built, from a recipe app to a fantasy basketball model.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn btn--quiet" href="https://github.com/mch050916">GitHub profile</a>
         </div>
       </div>
+      <dl class="hero__facts">
+        <div><dt>Studying</dt><dd>Bachelor of IT, Monash</dd></div>
+        <div><dt>Graduating</dt><dd>December 2026</dd></div>
+        <div><dt>Based in</dt><dd>Melbourne</dd></div>
+      </dl>
+    </div>
+  </section>
 
-      <ol class="index" aria-label="Projects">
-        <li><a href="#cloudkitchen"><span class="index__name">CloudKitchen Pro</span><span class="index__what">Recipes ranked by what is in your pantry</span><span class="index__stack">Angular, Express, MongoDB</span></a></li>
-        <li><a href="#nutritrack"><span class="index__name">NutriTrack</span><span class="index__what">Diet scoring and coaching on Android</span><span class="index__stack">Kotlin, Compose, Room</span></a></li>
-        <li><a href="#durant"><span class="index__name">DURANT</span><span class="index__what">Fantasy rankings that punish streaky players</span><span class="index__stack">Python, pandas</span></a></li>
-        <li><a href="#toolkit"><span class="index__name">Oracle databases</span><span class="index__what">Schemas from ER models, SQL beside MongoDB</span><span class="index__stack">Oracle, PL/SQL</span></a></li>
+  <section class="work" id="work">
+    <div class="container">
+      <h2 class="visually-hidden">Projects</h2>
+
+      <article class="project" id="cloudkitchen">
+        <div class="project__head">
+          <h3>CloudKitchen Pro</h3>
+          <p>Recipes hang on a rail as dockets, ranked by how much of each you already have.</p>
+          <p class="stack">Angular 20, Express 5, MongoDB, PWA</p>
+          <p class="links"><a href="https://cloudkitchen-pro.onrender.com">Live demo</a><a href="https://github.com/mch050916/cloudkitchen-pro">Source</a></p>
+        </div>
+        <figure class="shot">
+          <img src="img/pass.png" width="1440" height="985" loading="lazy" alt="The pass dashboard: four recipe dockets on a rail, each marked with how stocked it is, above a use-first list and stock by location">
+        </figure>
+      </article>
+
+      <article class="project project--phones" id="nutritrack">
+        <div class="project__head">
+          <h3>NutriTrack</h3>
+          <p>An Android app that scores a diet out of 100 and coaches it upward, with a clinician dashboard.</p>
+          <p class="stack">Kotlin, Jetpack Compose, Room, Retrofit</p>
+          <p class="links"><a href="https://github.com/mch050916/NutriTrack/releases/latest">Download the APK</a><a href="https://github.com/mch050916/NutriTrack">Source</a></p>
+        </div>
+        <div class="phones">
+          <figure class="shot"><img src="img/home.png" width="405" height="900" loading="lazy" alt="Home screen with the food quality score ring at 43.8 out of 100"></figure>
+          <figure class="shot"><img src="img/insights.png" width="405" height="900" loading="lazy" alt="Insights screen with a score bar for each food group"></figure>
+          <figure class="shot"><img src="img/coach.png" width="405" height="900" loading="lazy" alt="NutriCoach screen with a fruit nutrition lookup"></figure>
+        </div>
+      </article>
+
+      <article class="project" id="durant">
+        <div class="project__head">
+          <h3>DURANT</h3>
+          <p>Yahoo ranks players by average output. DURANT also penalises week-to-week swings, which lose head-to-head categories.</p>
+          <p class="formula">G = (x − μ) / √(σ² + κτ²)</p>
+          <p class="links"><a href="https://github.com/mch050916/FantasyBasketballRanking">Source</a></p>
+        </div>
+        <figure class="shot">
+          <img src="img/durant.png" width="1440" height="900" loading="lazy" alt="The DURANT draft board: players ranked by value, with category strength tags and a strip of per-category bars">
+        </figure>
+      </article>
+
+      <article class="project project--text" id="databases">
+        <div class="project__head">
+          <h3>Oracle databases</h3>
+          <p>Two Monash case studies: an Oracle schema designed from an ER model, and the same data queried in SQL and MongoDB.</p>
+          <p class="links"><a href="https://github.com/mch050916/OracleDatabaseDesign">Schema design</a><a href="https://github.com/mch050916/DataWrangling_SQLNoSQL">SQL and MongoDB</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about__grid">
+      <h2>Experience and awards</h2>
+      <ol class="trail">
+        <li><time>Jul to Nov 2026</time><div><h3>Business Analyst, Monash Industry Experience Studio</h3><p>Wrote the client documentation for a counselling practice’s project and got sign-off on the implementation plan and UAT reports.</p></div></li>
+        <li><time>2026</time><div><h3>Industry Impact Award, Monash hackathon</h3><p>For cliMATE, which turns Australian Climate Service hazard data into visuals people can act on.</p></div></li>
+        <li><time>Jan 2026</time><div><h3>AWS Cloud Practitioner Essentials</h3></div></li>
+        <li><time>Oct 2024</time><div><h3>ISC2 Certified in Cybersecurity</h3></div></li>
       </ol>
     </div>
   </section>
 
-  <section class="case" id="cloudkitchen">
-    <div class="container">
-      <div class="head-split">
-        <h2>CloudKitchen Pro</h2>
-        <p class="lead">Recipes hang on a rail as dockets, ranked by how much of each you already have.</p>
-      </div>
-      <figure class="shot shot--wide">
-        <img src="img/pass.png" width="1440" height="985" loading="lazy" alt="The pass dashboard: four recipe dockets on a rail, each marked with how stocked it is, above a use-first list and stock by location">
-        <figcaption>The pass: Avocado Toast Supreme is 83% stocked and still needs lemon juice.</figcaption>
-      </figure>
-      <div class="case__under">
-        <figure class="shot">
-          <img src="img/recipes.png" width="1440" height="900" loading="lazy" alt="Recipe list with search, meal filter and an in-stock tick beside each ingredient">
-          <figcaption>Recipes ticks each ingredient that is in stock.</figcaption>
-        </figure>
-        <div class="facts">
-          <dl>
-            <div><dt>Built with</dt><dd>Angular 20 with signals, Express 5, MongoDB, installable PWA</dd></div>
-            <div><dt>Tested</dt><dd>API tests and a frontend build on every push</dd></div>
-          </dl>
-          <p class="links"><a href="https://cloudkitchen-pro.onrender.com">Open the live demo</a><a href="https://github.com/mch050916/cloudkitchen-pro">Read the source</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="split" id="nutritrack">
-    <div class="container split__grid">
-      <div class="split__text">
-        <h2>NutriTrack</h2>
-        <p class="lead">An Android app that scores a diet out of 100 and coaches it upward.</p>
-        <dl>
-          <div><dt>Built with</dt><dd>Kotlin, Jetpack Compose, Room, Retrofit, MVVM</dd></div>
-          <div><dt>Coaching</dt><dd>Fruit lookups and Gemini tips, plus a clinician dashboard</dd></div>
-        </dl>
-        <p class="links"><a href="https://github.com/mch050916/NutriTrack/releases/latest">Download the APK</a><a href="https://github.com/mch050916/NutriTrack">Read the source</a></p>
-      </div>
-      <div class="phones">
-        <figure class="shot shot--phone">
-          <img src="img/home.png" width="405" height="900" loading="lazy" alt="Home screen with the food quality score ring at 43.8 out of 100">
-          <figcaption>Home, with the HEIFA score.</figcaption>
-        </figure>
-        <figure class="shot shot--phone">
-          <img src="img/insights.png" width="405" height="900" loading="lazy" alt="Insights screen with a score bar for each food group">
-          <figcaption>Insights, by food group.</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="durant" id="durant">
-    <div class="container">
-      <div class="head-split">
-        <h2>DURANT</h2>
-        <p class="lead">Yahoo ranks players by average output. DURANT also penalises week-to-week swings, which lose head-to-head categories.</p>
-      </div>
-      <p class="formula" role="img" aria-label="G equals player stat minus league mean, over the square root of sigma squared plus kappa tau squared">
-        <span class="nb">G = (x − μ) /</span> <span class="nb">√(σ² + κτ²)</span>
-      </p>
-      <figure class="shot shot--wide">
-        <img src="img/durant.png" width="1440" height="900" loading="lazy" alt="The DURANT draft board: players ranked by value, with category strength tags and a strip of per-category bars">
-        <figcaption>The draft board: search, filter by position, and mark picks to track your own team’s category needs.</figcaption>
-      </figure>
-      <p class="links"><a href="https://github.com/mch050916/FantasyBasketballRanking">Read the source</a></p>
-    </div>
-  </section>
-
-  <section class="toolkit" id="toolkit">
+  <section class="toolkit">
     <div class="container toolkit__grid">
       <h2>What I work in</h2>
       <ul class="rows">
         <li><h3>Web</h3><p>Angular, Node and Express, MongoDB, token auth, CI on GitHub Actions.</p></li>
         <li><h3>Android</h3><p>Kotlin, Jetpack Compose, Room and Retrofit, with Robolectric tests.</p></li>
-        <li><h3>Data</h3><p>Python and pandas for models, backtests and a trade analyser.</p></li>
-        <li><h3>Databases</h3><p>Oracle <a href="https://github.com/mch050916/OracleDatabaseDesign">schema design</a> from an ER model; <a href="https://github.com/mch050916/DataWrangling_SQLNoSQL">SQL beside MongoDB</a>.</p></li>
+        <li><h3>Data</h3><p>Python and pandas, Oracle SQL and PL/SQL, MongoDB.</p></li>
+        <li><h3>Languages</h3><p>English, Cantonese and Mandarin.</p></li>
       </ul>
     </div>
   </section>
@@ -138,9 +132,10 @@
     <ul class="footer__links">
       <li><a href="mailto:mancheukhinchester@gmail.com">mancheukhinchester@gmail.com</a></li>
       <li><a href="https://www.linkedin.com/in/chester-man/">LinkedIn</a></li>
-      <li><a href="https://github.com/mch050916">github.com/mch050916</a></li>
+      <li><a href="https://github.com/mch050916">GitHub</a></li>
+      <li><a href="cv/chester-man-cv.pdf" download>Download CV</a></li>
     </ul>
-    <p class="footer__legal">© 2026 Chester</p>
+    <p class="footer__legal">© 2026 Chester Man</p>
   </div>
 </footer>
 
